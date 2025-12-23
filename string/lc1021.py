@@ -3,7 +3,7 @@
 
 class Solution:
     def removeOuterParenthesis(self, s:str):
-        """ https://leetcode.com/problems/remove-outermost-parentheses/submissions/1862480370/ """
+        """ https://leetcode.com/problems/remove-outermost-parentheses """
         depth = 0
         lst = []
         for char in s:

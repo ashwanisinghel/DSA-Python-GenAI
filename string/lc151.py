@@ -1,5 +1,6 @@
 class Solution:
     def reverseWords(self, s: str) -> str:
+        """"https://leetcode.com/problems/reverse-words-in-a-string"""
         return ' '.join(s.split()[::-1])
         
     def reverseBruteForce(self, s:str)-> str:
